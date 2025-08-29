@@ -1,0 +1,1 @@
+export const serverURL = 'https://to-do-backend-zrws.onrender.com'
